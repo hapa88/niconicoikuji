@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>メソアメリカ vs イギリス文明発展年表</title>
+    <style>
+        body {
+            font-family: 'Noto Sans JP', Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        
+        .timeline-container {
+            position: relative;
+            overflow-x: auto;
+            padding: 20px 0;
+        }
+        
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            min-width: 800px;
+            position: relative;
+        }
+        
+        .timeline-header {
+            display: grid;
+            grid-template-columns: 120px 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #2c3e50;
+        }
+        
+        .timeline-row {
+            display: grid;
+            grid-template-columns: 120px 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 15px;
+            align-items: center;
+        }
+        
+        .year-label {
+            font-weight: bold;
+            color: #34495e;
+            text-align: center;
+            background: linear-gradient(45deg, #3498db, #2980b9);
+            color: white;
+            padding: 8px;
+            border-radius: 8px;
+            font-size: 0.9em;
+        }
+        
+        .event-card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .event-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+        
+        .mesoamerica {
+            border-left-color: #e74c3c;
+            background: linear-gradient(135deg, #fff5f5 0%, #ffe6e6 100%);
+        }
+        
+        .britain {
+            border-left-color: #27ae60;
+            background: linear-gradient(135deg, #f0fff4 0%, #e6ffe6 100%);
+        }
+        
+        .empty {
+            background: #f8f9fa;
+            color: #6c757d;
+            font-style: italic;
+            justify-content: center;
+        }
+        
+        .civilization-name {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .event-details {
+            font-size: 0.9em;
+            color: #555;
+        }
+        
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: bold;
+        }
+        
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            border-radius: 4px;
+        }
+        
+        .mesoamerica-color {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+        
+        .britain-color {
+            background: linear-gradient(135deg, #27ae60, #229954);
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                margin: 10px;
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .timeline-header,
+            .timeline-row {
+                grid-template-columns: 100px 1fr 1fr;
+                gap: 10px;
+            }
+            
+            .event-card {
+                padding: 10px;
+                font-size: 0.9em;
+            }
+            
+            .legend {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>メソアメリカ vs イギリス文明発展年表</h1>
+        
+        <div class="legend">
+            <div class="legend-item">
+                <div class="legend-color mesoamerica-color"></div>
+                <span>メソアメリカ文明</span>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color britain-color"></div>
+                <span>イギリス文明</span>
+            </div>
+        </div>
+        
+        <div class="timeline-container">
+            <div class="timeline">
+                <div class="timeline-header">
+                    <div>時代</div>
+                    <div>メソアメリカ</div>
+                    <div>イギリス</div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">紀元前13世紀</div>
+                    <div class="event-card mesoamerica">
+                        <div>
+                            <div class="civilization-name">オルメカ文明</div>
+                            <div class="event-details">メソアメリカ最古の文明の始まり</div>
+                        </div>
+                    </div>
+                    <div class="event-card empty">この時期の記録なし</div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">紀元前12世紀</div>
+                    <div class="event-card mesoamerica">
+                        <div>
+                            <div class="civilization-name">オルメカ文明</div>
+                            <div class="event-details">継続発展</div>
+                        </div>
+                    </div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">ケルト文化</div>
+                            <div class="event-details">ブリテン島に広がる</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">紀元前6世紀</div>
+                    <div class="event-card mesoamerica">
+                        <div>
+                            <div class="civilization-name">サポテカ文明</div>
+                            <div class="event-details">モンテ・アルバン都市国家</div>
+                        </div>
+                    </div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">ケルト文化</div>
+                            <div class="event-details">継続発展</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">紀元前1世紀</div>
+                    <div class="event-card mesoamerica">
+                        <div>
+                            <div class="civilization-name">テオティワカン文明</div>
+                            <div class="event-details">巨大都市の建設開始</div>
+                        </div>
+                    </div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">ローマ支配下</div>
+                            <div class="event-details">ブリタニア属州</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">5世紀</div>
+                    <div class="event-card mesoamerica">
+                        <div>
+                            <div class="civilization-name">テオティワカン文明</div>
+                            <div class="event-details">最盛期</div>
+                        </div>
+                    </div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">アングロ＝サクソン七王国</div>
+                            <div class="event-details">ローマ撤退後の成立</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">8世紀</div>
+                    <div class="event-card mesoamerica">
+                        <div>
+                            <div class="civilization-name">サポテカ文明</div>
+                            <div class="event-details">衰退期</div>
+                        </div>
+                    </div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">アングロ＝サクソン</div>
+                            <div class="event-details">七王国の争い</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">927年</div>
+                    <div class="event-card empty">記録なし</div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">イングランド王国</div>
+                            <div class="event-details">統一王国の成立</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">10〜12世紀</div>
+                    <div class="event-card mesoamerica">
+                        <div>
+                            <div class="civilization-name">トルテカ文明</div>
+                            <div class="event-details">トゥーラを中心とした支配</div>
+                        </div>
+                    </div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">ノルマン朝</div>
+                            <div class="event-details">1066年ウィリアム征服王</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">11世紀末</div>
+                    <div class="event-card mesoamerica">
+                        <div>
+                            <div class="civilization-name">トルテカ文明</div>
+                            <div class="event-details">継続発展</div>
+                        </div>
+                    </div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">学術発展</div>
+                            <div class="event-details">オックスフォード大学成立</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">14世紀</div>
+                    <div class="event-card mesoamerica">
+                        <div>
+                            <div class="civilization-name">アステカ帝国</div>
+                            <div class="event-details">テノチティトランを首都</div>
+                        </div>
+                    </div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">プランタジネット朝</div>
+                            <div class="event-details">中世イングランド</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">1521年</div>
+                    <div class="event-card mesoamerica">
+                        <div>
+                            <div class="civilization-name">アステカ帝国滅亡</div>
+                            <div class="event-details">スペイン征服</div>
+                        </div>
+                    </div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">チューダー朝</div>
+                            <div class="event-details">ヘンリー8世の時代</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">1707年</div>
+                    <div class="event-card empty">植民地時代</div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">グレートブリテン王国</div>
+                            <div class="event-details">スコットランドと合同</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-row">
+                    <div class="year-label">1801年</div>
+                    <div class="event-card empty">植民地時代</div>
+                    <div class="event-card britain">
+                        <div>
+                            <div class="civilization-name">連合王国成立</div>
+                            <div class="event-details">現在の「イギリス」の原型</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
